@@ -1,0 +1,17 @@
+.env
+pgdata/
+*.db
+*.sqlite
+*.exe
+*.out
+/app
+/tickets
+*.test
+*.prof
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*.log
